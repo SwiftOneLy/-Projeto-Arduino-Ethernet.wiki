@@ -1,0 +1,1 @@
+Seja bem-vindo à Wiki do nosso projeto, desenvolvido como trabalho de conclusão de mais uma Unidade Curricular (UC) do Senac. Aqui você encontrará todas as informações necessárias sobre o funcionamento, configuração e utilização do projeto.
